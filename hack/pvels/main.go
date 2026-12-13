@@ -20,7 +20,7 @@ import (
 	corev1 "k8s.io/api/core/v1"
 	"sigs.k8s.io/yaml"
 
-	"github.com/klarsmith/kubevm-provider-proxmox/internal/proxmox"
+	"github.com/vm-api/vm-api-provider-proxmox/internal/proxmox"
 )
 
 func main() {

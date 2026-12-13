@@ -15,7 +15,7 @@ import (
 	"os"
 	"time"
 
-	"github.com/klarsmith/kubevm-provider-proxmox/internal/proxmox/proxmoxfake"
+	"github.com/vm-api/vm-api-provider-proxmox/internal/proxmox/proxmoxfake"
 )
 
 func main() {

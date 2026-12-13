@@ -11,7 +11,7 @@ import (
 
 	vmcore "github.com/vm-api/vm-api/controller/controllers/virtualmachine"
 
-	"github.com/klarsmith/kubevm-provider-proxmox/controllers/proxmoxvirtualmachine"
+	"github.com/vm-api/vm-api-provider-proxmox/controllers/proxmoxvirtualmachine"
 )
 
 // +kubebuilder:rbac:groups=vm-api.io,resources=virtualmachines,verbs=get;list;watch;patch

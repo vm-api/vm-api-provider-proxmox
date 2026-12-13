@@ -10,8 +10,8 @@ import (
 
 	vmv1a1 "github.com/vm-api/vm-api/api/v1alpha1"
 
-	pxv1a1 "github.com/klarsmith/kubevm-provider-proxmox/api/v1alpha1"
-	"github.com/klarsmith/kubevm-provider-proxmox/internal/proxmox"
+	pxv1a1 "github.com/vm-api/vm-api-provider-proxmox/api/v1alpha1"
+	"github.com/vm-api/vm-api-provider-proxmox/internal/proxmox"
 )
 
 const (

@@ -111,7 +111,7 @@ kind with the fake Proxmox running as a Pod:
 ```sh
 docker build -f hack/fakepve/Dockerfile -t fakepve:dev .
 make image-build
-kind load docker-image fakepve:dev ghcr.io/klarsmith/kubevm-provider-proxmox:dev --name kubevm-dev
+kind load docker-image fakepve:dev ghcr.io/vm-api/vm-api-provider-proxmox:dev --name kubevm-dev
 kubectl create namespace team-a
 kubectl apply -f hack/fakepve/deploy.yaml   # fakepve + its credentials Secret
 make deploy
@@ -152,7 +152,7 @@ The first boot runs the setup and leaves the Secret at the end of
 1. In `CHANGELOG.md`, rename `## [Unreleased]` to `## [X.Y.Z] - YYYY-MM-DD`
    and add a fresh empty `## [Unreleased]` above it.
 2. Commit, then tag: `git tag vX.Y.Z && git push origin vX.Y.Z`.
-3. The release workflow builds `ghcr.io/<owner>/kubevm-provider-proxmox:vX.Y.Z`
+3. The release workflow builds `ghcr.io/vm-api/vm-api-provider-proxmox:vX.Y.Z`
    (amd64 and arm64), renders `install.yaml`, and publishes a GitHub release
    with that version's changelog section as notes. It fails if the
    changelog has no section for the tag.

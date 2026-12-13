@@ -1,4 +1,4 @@
-# kubevm-provider-proxmox
+# vm-api-provider-proxmox
 
 A [VM API](https://github.com/vm-api/vm-api)
 infrastructure provider for Proxmox VE. It backs a portable
