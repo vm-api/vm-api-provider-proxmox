@@ -13,8 +13,8 @@ import (
 	"sigs.k8s.io/controller-runtime/pkg/controller/controllerutil"
 	"sigs.k8s.io/controller-runtime/pkg/log"
 
-	pxv1a1 "github.com/klarsmith/kubevm-provider-proxmox/api/v1alpha1"
-	"github.com/klarsmith/kubevm-provider-proxmox/internal/proxmox"
+	pxv1a1 "github.com/vm-api/vm-api-provider-proxmox/api/v1alpha1"
+	"github.com/vm-api/vm-api-provider-proxmox/internal/proxmox"
 )
 
 // reconcileDelete hard-stops and destroys the VM, then releases the

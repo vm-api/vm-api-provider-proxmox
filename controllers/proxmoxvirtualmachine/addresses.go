@@ -8,8 +8,8 @@ import (
 	"net"
 	"strings"
 
-	pxv1a1 "github.com/klarsmith/kubevm-provider-proxmox/api/v1alpha1"
-	"github.com/klarsmith/kubevm-provider-proxmox/internal/proxmox"
+	pxv1a1 "github.com/vm-api/vm-api-provider-proxmox/api/v1alpha1"
+	"github.com/vm-api/vm-api-provider-proxmox/internal/proxmox"
 )
 
 // addresses reads guest addresses from the QEMU guest agent. Loopback and

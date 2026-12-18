@@ -8,7 +8,7 @@ package proxmoxfake
 import (
 	"context"
 	"fmt"
-	"github.com/klarsmith/kubevm-provider-proxmox/internal/proxmox"
+	"github.com/vm-api/vm-api-provider-proxmox/internal/proxmox"
 	"net/url"
 	"regexp"
 	"sort"

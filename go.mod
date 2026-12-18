@@ -1,4 +1,4 @@
-module github.com/klarsmith/kubevm-provider-proxmox
+module github.com/vm-api/vm-api-provider-proxmox
 
 go 1.26.0
 

@@ -33,7 +33,7 @@ spec:
           type: RuntimeDefault
       containers:
         - name: manager
-          image: ghcr.io/klarsmith/kubevm-provider-proxmox:dev
+          image: ghcr.io/vm-api/vm-api-provider-proxmox:dev
           args:
             - --allowed-pool=kubevm-dev
             - --leader-elect

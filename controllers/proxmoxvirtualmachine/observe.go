@@ -11,8 +11,8 @@ import (
 
 	ctrl "sigs.k8s.io/controller-runtime"
 
-	pxv1a1 "github.com/klarsmith/kubevm-provider-proxmox/api/v1alpha1"
-	"github.com/klarsmith/kubevm-provider-proxmox/internal/proxmox"
+	pxv1a1 "github.com/vm-api/vm-api-provider-proxmox/api/v1alpha1"
+	"github.com/vm-api/vm-api-provider-proxmox/internal/proxmox"
 )
 
 // converge moves the VM one step towards the spec and records what it

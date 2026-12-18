@@ -5,8 +5,8 @@ package proxmox_test
 import (
 	"context"
 	"errors"
-	. "github.com/klarsmith/kubevm-provider-proxmox/internal/proxmox"
-	"github.com/klarsmith/kubevm-provider-proxmox/internal/proxmox/proxmoxfake"
+	. "github.com/vm-api/vm-api-provider-proxmox/internal/proxmox"
+	"github.com/vm-api/vm-api-provider-proxmox/internal/proxmox/proxmoxfake"
 	"net/http"
 	"net/http/httptest"
 	"net/url"

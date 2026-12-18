@@ -26,6 +26,11 @@ renames that heading to the version and date (see
   and re-create the objects as `VirtualMachine` / `ProxmoxVirtualMachine`
   with the new `apiVersion`, `infrastructureRef` and annotation.
 - The `make kubevm-crd` target is now `make vm-api-crd`.
+- **Breaking:** the repository moved to
+  [vm-api/vm-api-provider-proxmox](https://github.com/vm-api/vm-api-provider-proxmox).
+  The Go module is `github.com/vm-api/vm-api-provider-proxmox` and the image
+  is `ghcr.io/vm-api/vm-api-provider-proxmox`. Names inside the cluster and
+  on the Proxmox side are unchanged.
 
 ## [0.1.0] - 2026-10-07
 
@@ -83,5 +88,5 @@ KubeVM at `vmware-tanzu/vm-operator@c2daa3ae` (`feature/kube-vm`).
   for raw API reads) for inspecting one, and `hack/fakepve` to run the fake
   Proxmox inside kind for an in-cluster test of the manager.
 
-[Unreleased]: https://github.com/klarsmith/kubevm-provider-proxmox/compare/v0.1.0...HEAD
-[0.1.0]: https://github.com/klarsmith/kubevm-provider-proxmox/releases/tag/v0.1.0
+[Unreleased]: https://github.com/vm-api/vm-api-provider-proxmox/compare/v0.1.0...HEAD
+[0.1.0]: https://github.com/vm-api/vm-api-provider-proxmox/releases/tag/v0.1.0

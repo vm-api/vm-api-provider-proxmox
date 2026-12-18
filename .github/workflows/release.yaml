@@ -48,7 +48,7 @@ jobs:
 
       - name: Render install manifest
         run: |
-          sed "s|ghcr.io/klarsmith/kubevm-provider-proxmox:dev|ghcr.io/${{ github.repository }}:${{ github.ref_name }}|" \
+          sed "s|ghcr.io/vm-api/vm-api-provider-proxmox:dev|ghcr.io/${{ github.repository }}:${{ github.ref_name }}|" \
             config/manager/manager.yaml > config/manager/manager.release.yaml
           mv config/manager/manager.release.yaml config/manager/manager.yaml
           kubectl kustomize config > install.yaml

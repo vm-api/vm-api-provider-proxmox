@@ -17,7 +17,7 @@ SETUP_ENVTEST  := go run sigs.k8s.io/controller-runtime/tools/setup-envtest@rele
 # with the pseudo-version in go.mod.
 VM_API_COMMIT := 4d17e64bf81d6b566c12e88ead6273e9357675af
 
-IMG ?= ghcr.io/klarsmith/kubevm-provider-proxmox:dev
+IMG ?= ghcr.io/vm-api/vm-api-provider-proxmox:dev
 KUBECTL ?= kubectl
 
 ##@ Help

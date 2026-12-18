@@ -12,7 +12,7 @@ import (
 
 	vmv1a1 "github.com/vm-api/vm-api/api/v1alpha1"
 
-	pxv1a1 "github.com/klarsmith/kubevm-provider-proxmox/api/v1alpha1"
+	pxv1a1 "github.com/vm-api/vm-api-provider-proxmox/api/v1alpha1"
 )
 
 // StatusHashAnnotation is stamped on the parent VirtualMachine with a hash
